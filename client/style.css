@@ -1,0 +1,14 @@
+.red-dot {
+  width: 10px;
+  aspect-ratio: 1;
+  background-color: red;
+  border-radius: 50%;
+  position: absolute;
+  right: -5px;
+  top: -5px;
+}
+
+#notifications {
+  display: inline-block;
+  position: relative;
+}
